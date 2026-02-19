@@ -207,3 +207,52 @@ public static float sumar(float a, float b) {
 ```
 
 Java elegirá automáticamente cuál usar según los parámetros que reciba. 
+
+
+### Introducción a la recursividad
+Es como se llama a una función que se llama a sí misma para resolver un problema, es como un bucle pero si usar la estructura del bucle. 
+```java
+//int n = 3;
+public static void cuentaAtras(int n) { 
+	if (n == 0) { 
+	System.out.println("Start!"); 
+	} else { 
+		System.out.println(n); 
+		cuentaAtras(n - 1); // llamada recursiva 
+	} 
+}
+```
+En este ejemplo se ve como en la estructura del if en el else que es lo primero que se ejecuta se muestra el número y después se llama a sí misma  pero restando uno, cada vez.
+De forma que cuanto llegue a 0 el bucle parará porque en vez de entrar en el else entra al if y ahí para la ejecución.
+```
+3
+2
+1
+Start!
+```
+
+```java
+public class Main {
+  public static int sum(int k) {
+    if (k > 0) {
+      return k + sum(k - 1);
+    } else {
+      return 0;
+    }
+  }
+
+  public static void main(String[] args) {
+    int result = sum(10);
+    System.out.println(result);
+  }
+}
+```
+
+```
+10 + sum(9)  
+10 + ( 9 + sum(8) )  
+10 + ( 9 + ( 8 + sum(7) ) )  
+...  
+10 + 9 + 8 + 7 + 6 + 5 + 4 + 3 + 2 + 1 + sum(0)  
+10 + 9 + 8 + 7 + 6 + 5 + 4 + 3 + 2 + 1 + 0
+```
