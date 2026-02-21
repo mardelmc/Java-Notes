@@ -234,3 +234,25 @@ Cualquier otra, sale "Opcion equivocada", el menú siempre se genera hasta que s
 
 
 ### Ejercicio 10 - Calcular factorial
+Calcula el factorial de un número introducido por consola
+
+	
+	
+	```java
+	public class Main {
+	  static int factorial(int n) {
+	    if (n > 1) {
+	      return n * factorial(n - 1);
+	    } else {
+	      return 1;
+	    }
+	  }
+	
+	  public static void main(String[] args) {
+	    System.out.println("Factorial of 5 is " + factorial(5));
+	  }
+	}
+	```
+
+
+### Ejercicio ..
