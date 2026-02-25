@@ -1,4 +1,4 @@
-# Tema 4: Programación modular
+# Programación modular
 
 ## Concepto
 Consiste en dividir un programa grande en partes más pequeñas, que realizan tareas concretas.

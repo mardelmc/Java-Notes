@@ -1,4 +1,4 @@
-# TEMA 1: FUNDAMENTOS TEÓRICOS
+# FUNDAMENTOS TEÓRICOS
 
 **PROGRAMA INFORMÁTICO:** Conjunto de instrucciones que el ordenador entiende y ejecuta para realizar una acción.
 
@@ -9,7 +9,7 @@
 [...]
 
 
-# TEMA 2: INTRODUCCION A JAVA
+# INTRODUCCION A JAVA
 
 Para comenzar se empieza con una [[clase pública]] y un [[método]] que está dentro de la clase. 
 

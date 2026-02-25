@@ -256,3 +256,33 @@ Calcula el factorial de un número introducido por consola
 
 
 ### Ejercicio ..
+
+
+
+### Cálculo de IVA
+Pedir precio de producto e indicar si es de primera necesidad. Aplicar IVA reducido (12%) o general (21%).
+Ejemplo:
+Precio: 100
+Primera necesidad? Sí
+Con IVA Reducido: 112€
+
+Precio: 100
+Primera necesidad? No
+Con IVA General: 121€
+
+### Suma hasta número negativo
+Sumar números hasta que el usuario introduzca uno negativo.
+
+### Contraseña 
+Escribe una aplicación con un String que contenga una contraseña cualquiera. Después se te pedirá que introduzcas la contraseña, con 3 intentos. Cuando aciertes ya no pedirá mas la contraseña y mostrara un mensaje diciendo "Enhorabuena".
+### Sumas y restas
+Pedir números al usuario y cuando el usuario meta un 0 se terminará el programa.  
+Al terminar, mostrará lo siguiente:  
+– mayor numero introducido  
+– menor numero introducido  
+– suma de todos los numeros  
+– suma de los numeros positivos  
+– suma de los numeros negativos  
+– media de la suma (la primera que pido)
+
+

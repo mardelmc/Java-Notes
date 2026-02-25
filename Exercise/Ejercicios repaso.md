@@ -22,13 +22,21 @@ Pedir grados Celsius y convertir a Fahrenheit.
 
 Pedir dos números y una operación (+, -, *, /) y mostrar el resultado.
 
-### 6️⃣ Número mayor de tres
+###  Número mayor de tres
 
 Pedir tres números y mostrar cuál es el mayor.
 
-### 7️⃣ Cálculo de IVA
+### Cálculo de IVA
 
-Pedir precio de producto e indicar si es de primera necesidad. Aplicar IVA reducido o general.
+Pedir precio de producto e indicar si es de primera necesidad. Aplicar IVA reducido (12%) o general (21%).
+Ejemplo:
+Precio: 100
+Primera necesidad? Sí
+Con IVA Reducido: 112€
+
+Precio: 100
+Primera necesidad? No
+Con IVA General: 121€
 
 ---
 
