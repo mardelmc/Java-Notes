@@ -234,6 +234,57 @@ Cualquier otra, sale "Opcion equivocada", el menú siempre se genera hasta que s
 
 
 ### Ejercicio 10 - Calcular factorial
+<<<<<<< ours
+Calcula el factorial de un numero pedido por consola.
+Ejemplo: 6!
+6 * 5 * 4 * 3 * 2 * 1
+
+Recuerda que si llegas a 0 devuelve 0 en total.
+
+### Declarar array
+Declaras un array de un numero pedido en pantalla y lo rellenas de numeros aleatorios del 1 al 50 y los muestras por pantalla.
+	Ej: de cuanto quieres que sea el array? 7
+		array[7]
+array{4,5,3,6};
+
+4,48,34,65
+### Array y media
+
+Rellenar array (10 dimension) con números introducidos por teclado y calcular la media. 
+Mostrar cuántos están por encima.
+
+Ej: nums = [4, 5, 6, 4, 7]
+	media = 5
+	 por encima de 5 = 6, 7
+
+### Contar positivos, negativos y ceros
+
+Desde el ejercicio anterior, clasificar si es positivo, negativo o ceros...
+Ej: nums = [-4, 3 ,4, 6,7, 0]
+positivos = ...
+negativos = ...
+ceros = ...
+
+### Mostrar el mayor y el menor del array
+Desde el ejercicio anterior, mostrar el mayor y el menor.
+
+
+
+
+
+### Operaciones con array
+
+Permitir buscar, modificar o sumar elementos del array.
+
+### Matriz bidimensional
+
+Crear y mostrar matriz en formato tabla.
+
+### Matriz 5x4 con número mayor
+
+Rellenar matriz con números aleatorios y encontrar el mayor indicando posición.
+||||||| ancestor
+=======
 Calcula el factorial de un número introducido por consola
 
 	
@@ -256,3 +307,4 @@ Calcula el factorial de un número introducido por consola
 
 
 ### Ejercicio ..
+>>>>>>> theirs

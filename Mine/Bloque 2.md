@@ -343,4 +343,3 @@ Todos los bucles (while, do-while, for) son equivalentes en potencia. Es decir, 
 * for → número de iteraciones conocido. 
 * while → número de repeticiones indeterminado. 
 * do-while → número de repeticiones indeterminado y debe ejecutarse al menos una vez.
-

@@ -106,27 +106,27 @@ Mostrar una figura (triángulo/pirámide) según número introducido.
 
 # 🔵 TEMA 4 – Arrays y matrices
 
-### 2️⃣4️⃣ Array y media
+### Array y media
 
 Rellenar array con números y calcular la media. Mostrar cuántos están por encima.
 
-### 2️⃣5️⃣ Contar positivos, negativos y ceros
+### Contar positivos, negativos y ceros
 
 Guardar números en array y clasificarlos.
 
-### 2️⃣6️⃣ Mayor y menor en array
+### Mayor y menor en array
 
 Determinar el valor máximo y mínimo de un conjunto.
 
-### 2️⃣7️⃣ Operaciones con array
+### Operaciones con array
 
 Permitir buscar, modificar o sumar elementos del array.
 
-### 2️⃣8️⃣ Matriz bidimensional
+### Matriz bidimensional
 
 Crear y mostrar matriz en formato tabla.
 
-### 2️⃣9️⃣ Matriz 5x4 con número mayor
+### Matriz 5x4 con número mayor
 
 Rellenar matriz con números aleatorios y encontrar el mayor indicando posición.
 
