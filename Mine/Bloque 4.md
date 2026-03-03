@@ -66,7 +66,10 @@ for (double nota : notas) {
 
 ### ¿Cuándo usar un bucle u otro?
 Usa el for normal (con índice i) cuando: 
-● Necesitas saber la posición del elemento (por ejemplo, para decir "La nota del alumno 1 es..."). ● Necesitas modificar el contenido del array (ej: notas[i] = 5;). ● No quieres recorrer el array completo (por ejemplo, solo la mitad inversa). Usa el for-each cuando: ● Solo quieres leer todos los datos uno por uno. ● Quieres un código más limpio y evitar errores de "índice fuera de límites". 
+* Necesitas saber la posición del elemento (por ejemplo, para decir "La nota del alumno 1 es..."). 
+*  Necesitas modificar el contenido del array (ej: notas[i] = 5;). 
+*  No quieres recorrer el array completo (por ejemplo, solo la mitad inversa). Usa el for-each cuando: 
+* Solo quieres leer todos los datos uno por uno. ● Quieres un código más limpio y evitar errores de "índice fuera de límites". 
 
 
 ¡Ojo! En un bucle for-each, la variable temporal (ej. nota) es una copia del valor. Si modificas nota dentro del bucle, NO se modifica el array original. Para modificar el array, necesitas obligatoriamente el índice (i) del bucle for clásico.
